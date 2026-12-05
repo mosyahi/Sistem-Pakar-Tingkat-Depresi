@@ -3,12 +3,8 @@
 
 ## Apa itu Sispasi UMC?
 
-Sispasi UMC adalah sistem pakar untuk mendiagnosis tingkat depresi pada mahasiswa tingkat akhir dengan menggunakan metode *certainty factor. Untuk link demo silahkan klik [Demo Aplikasi](https://sispasi.mochsyarifhidayat.my.id/). Demo app tersebut mungkin akan membutuhkan waktu yang agak lama saat dibuka karena menggunakan hosting gratis, dan fitur login with google tidak di masukkan kedalam demo tersebut dikarenakan library google client terlalu besar sehingga storage hosting tidak cukup.
+Sispasi UMC adalah sistem pakar untuk mendiagnosis tingkat depresi pada mahasiswa tingkat akhir dengan menggunakan metode *certainty factor*.
 
-#### ENJOYY
-* Copyright 2023 Mosyahizuku.
-* Contact Person [Website Mosyahizuku](https://mochsyarifhidayat.my.id) Or [Whatsapp](https://wa.me/628988658838)
-* [Link Demo Aplikasi](https://sispasi.mochsyarifhidayat.my.id/)
 
 ## Framework dan Library yang digunakan
 - [Codeigniter 4](https://codeigniter.com/)
@@ -157,12 +153,7 @@ Dengan adanya aplikasi sistem pakar diagnosis tingkat depresi ini diharapkan dap
 Jangan lupa star yaa.....
 
 ## License
-Copyright © 2023 Mosyahi-Dev.
-* cp [Mosyahizuku](https://mochsyarifhidayat.my.id/) Or [Whatsapp](https://wa.me/628988658838)
-* [Link Demo Aplikasi](https://sispasi.mochsyarifhidayat.my.id/)
+Copyright © 2023 Mosyahi.
 
-## Authors
-[Mosyahi-Dev](https://instagram.com/mochsyarifhidayat13)
-
-
-
+## Author
+**Mosyahi**

@@ -1,159 +1,202 @@
-![My Image](Screenshoot/landing.png)
+<div align="center">
+
+![Landing Page](Screenshoot/landing.png)
+
 # SISPASI UMC 2023
 
-## Apa itu Sispasi UMC?
+**Sistem Pakar Diagnosis Tingkat Depresi pada Mahasiswa Tingkat Akhir menggunakan Metode *Certainty Factor***
 
-Sispasi UMC adalah sistem pakar untuk mendiagnosis tingkat depresi pada mahasiswa tingkat akhir dengan menggunakan metode *certainty factor*.
+[![PHP](https://img.shields.io/badge/PHP-7.4%2B%20%7C%208.0%2B-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
+[![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter-4.x-EF4223?style=flat-square&logo=codeigniter&logoColor=white)](https://codeigniter.com/)
+[![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
+</div>
 
-## Framework dan Library yang digunakan
-- [Codeigniter 4](https://codeigniter.com/)
-- [Bootstrap 5](https://getbootstrap.com/)
-- [Template Dashboard by SB-Admin](https://startbootstrap.com/theme/sb-admin-2)
-- [Template Landing by Arsha](https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/)
-- PHPMailer
-- Google Client
-- DOMPdf
-- PHPOffice
+---
 
-## Fitur 
+## Daftar Isi
+
+- [Tentang SISPASI UMC](#tentang-sispasi-umc)
+- [Tech Stack & Library](#tech-stack--library)
+- [Fitur Utama](#fitur-utama)
+- [Dokumentasi Tampilan](#dokumentasi-tampilan)
+- [Instalasi & Menjalankan Project](#instalasi--menjalankan-project)
+- [Konfigurasi Tambahan (Google OAuth & Email SMTP)](#konfigurasi-tambahan-google-oauth--email-smtp)
+- [Kontribusi](#kontribusi)
+- [Lisensi](#lisensi)
+
+---
+
+## Tentang SISPASI UMC
+
+**SISPASI UMC** adalah aplikasi web sistem pakar untuk membantu mendiagnosis tingkat depresi pada mahasiswa tingkat akhir menggunakan metode **Certainty Factor (CF)**. Aplikasi ini menyediakan alur diagnosa mandiri berbasis gejala & pertanyaan personal, lengkap dengan rincian perhitungan CF, solusi penanganan, serta laporan PDF/Excel untuk admin maupun pengguna.
+
+---
+
+## Tech Stack & Library
+
+- **Backend:** [CodeIgniter 4](https://codeigniter.com/) (PHP 7.4+ / 8.0+)
+- **Frontend:** [Bootstrap 5](https://getbootstrap.com/), [SB-Admin 2](https://startbootstrap.com/theme/sb-admin-2), [Arsha Landing Template](https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/)
+- **Autentikasi & Email:** `google/apiclient` (Google OAuth2), `phpmailer/phpmailer`
+- **Ekspor Dokumen:** `dompdf/dompdf` (PDF), `phpoffice/phpspreadsheet` (Excel)
+
+---
+
+## Fitur Utama
+
 ### Halaman Utama
-- Landing Page
-- Halaman Tentang, Informasi, FAQ dan Kontak
-- Halaman Kritik Dan Saran (Pemberitahuan dan ucapan terima kasih Akan terkirim melalu Email)
+- Landing Page informatif
+- Halaman Tentang, Informasi, FAQ, dan Kontak
+- Halaman Kritik dan Saran (notifikasi otomatis terkirim melalui Email)
 
 ### Halaman Cek Diagnosa
-- Homepage Cek Diagnosa              
+- Homepage Cek Diagnosa & Panduan Pemakaian
 - Form Biodata
-- Form Pertanyaa Internal (Pribadi)
-- Form Gejala
-- Panduan pemakaian
+- Form Pertanyaan Internal (Pribadi)
+- Form Pemilihan Gejala
 
 ### Halaman Hasil Diagnosa
-- Homepage Hasil Diagnosa              
-- Tampil jumlah gejala terpilih dan tak terpilih
-- Tampil Nilai CF Akhir terbesar dan Persentase
-- Tampil jawaban mengenai pertanyaan personal (Pribadi)
-- Tampil perbandingan persentase dengan penyakit lain
-- Tampil detail perhitungan
-- Tampil deskripsi depresi dan solusi penanganan
-- Unduh hasil diagnosis (PDF)
+- Ringkasan jumlah gejala terpilih dan tidak terpilih
+- Nilai *Certainty Factor* (CF) akhir terbesar dan persentase tingkat depresi
+- Perbandingan persentase dengan kategori lainnya
+- Rincian langkah perhitungan CF secara transparan
+- Deskripsi tingkat depresi, jawaban pertanyaan personal, dan solusi penanganan
+- Unduh hasil diagnosa dalam format **PDF**
 
-### Login User
-- Memakai Email dan Password (Enskripsi)
-- Register (Akan dapat Email OTP)
-- Lupa Password (Akan dapat Email Token)
-- Login With Google (OAuth2)
-
-### Login Admin
-- Memakai Username dan Password
+### Autentikasi (User & Admin)
+- **User:** Login dengan Email & Password (terenkripsi), Register dengan **Email OTP**, Lupa Password dengan **Email Token**, serta **Login with Google (OAuth2)**
+- **Admin:** Login menggunakan Username dan Password
 
 ### Dashboard Admin
-- Data Gejala, Penyakit, dan FAQ (Crud)
-- Data Aturan/Rule (Untuk setting nilai pakar)
-  * Setting nilai MB dan MD
-  * nilai CF pakar otomatis keluar saat nilai MB dan MD dimasukkan
-- Data laporan diagnosa
-  * Fitur Truncate Data
-  * Fitur Unduh PDF
-  * Fitur Unduh Excel
-  * Fitur Cetak Langsung
-  * View data individu
-  * Unduh PDF (Individu)
-- Data Admin & User
-- Data OTP & Token Reset Password
+- CRUD Data Gejala, Penyakit/Tingkat Depresi, dan FAQ
+- **Data Aturan / Rule Pakar:** Pengaturan nilai **MB** (*Measure of Belief*) dan **MD** (*Measure of Disbelief*) dengan kalkulasi nilai CF pakar otomatis
+- **Laporan Diagnosa:**
+  - Lihat data individu & unduh PDF individu
+  - Ekspor laporan ke **PDF** & **Excel**
+  - Cetak langsung & fitur *Truncate Data*
+- Manajemen Data Admin, User, OTP, dan Token Reset Password
 
-## Dokumentasi Project
+---
+
+## Dokumentasi Tampilan
+
 ### Halaman Diagnosa
 | Form Login | Login Success |
-| -------------- | -------------- |
-| ![My Image](Screenshoot/login-user.png) | ![My Image](Screenshoot/log-user-success.png) |
-| Form Biodata | Form Pertanyaan |
-| ![My Image](Screenshoot/biodata.png) | ![My Image](Screenshoot/pertanyaan.png) |
-| Form Pilih Gejala | Hasil Diagnosa (1) |
-| ![My Image](Screenshoot/pilih-gejala.png) | ![My Image](Screenshoot/hasil-1.png) |
-| Hasil Diagnosa (2) | Hasil Diagnosa (3) |
-| ![My Image](Screenshoot/hasil-2.png) | ![My Image](Screenshoot/hasil-3.png) |
+| :---: | :---: |
+| ![Form Login](Screenshoot/login-user.png) | ![Login Success](Screenshoot/log-user-success.png) |
+| **Form Biodata** | **Form Pertanyaan** |
+| ![Form Biodata](Screenshoot/biodata.png) | ![Form Pertanyaan](Screenshoot/pertanyaan.png) |
+| **Form Pilih Gejala** | **Hasil Diagnosa (1)** |
+| ![Form Pilih Gejala](Screenshoot/pilih-gejala.png) | ![Hasil Diagnosa 1](Screenshoot/hasil-1.png) |
+| **Hasil Diagnosa (2)** | **Hasil Diagnosa (3)** |
+| ![Hasil Diagnosa 2](Screenshoot/hasil-2.png) | ![Hasil Diagnosa 3](Screenshoot/hasil-3.png) |
 
-### Halaman Dashboard
-| Dashboard 1 | Data Aturan/Rule |
-| -------------- | -------------- |
-| ![My Image](Screenshoot/dashboard-1.png) | ![My Image](Screenshoot/aturan.png) |
-| Laporan Diagnosa All | Laporan Diagnosa Individu |
-| ![My Image](Screenshoot/dashboard-2.png) | ![My Image](Screenshoot/dashboard-3.png) |
+### Halaman Dashboard Admin
+| Dashboard | Data Aturan / Rule |
+| :---: | :---: |
+| ![Dashboard](Screenshoot/dashboard-1.png) | ![Data Aturan](Screenshoot/aturan.png) |
+| **Laporan Diagnosa (Semua)** | **Laporan Diagnosa (Individu)** |
+| ![Laporan All](Screenshoot/dashboard-2.png) | ![Laporan Individu](Screenshoot/dashboard-3.png) |
 
+---
 
-## Run Project
+## Instalasi & Menjalankan Project
+
 ### Persyaratan
 - [Composer](https://getcomposer.org/)
-- [XAMPP](https://www.apachefriends.org/download.html) atau sejenisnya dengan versi php 7.4++ dengan mengaktifkan ``intl`` pada ``xampp\config\php.ini`` hapus tanda `` ; ``
+- PHP 7.4+ atau 8.0+ (misalnya via [XAMPP](https://www.apachefriends.org/download.html))
+- Pastikan ekstensi `intl` aktif di `php.ini` (hapus tanda `;` pada `;extension=intl`)
 
-### Instalasi Project
-- Unduh dan import project ini ke dalam direktori proyek anda (htdocs).
-- konfigurasi file ``env example`` menjadi ``.env`` lalu ubah nama database, username dan password (jika ada)
-- Ubah url yang terletak pada ``app/config/App.php`` lalu ubah bagian ``public string $baseURL`` sesuai dengan alamat project anda.
-- Penting!! Install dependencies yang diperlukan dengan cara menjalankan perintah berikut di terminal:
-```code
-composer install
-```
-- buat database pada phpmyadmin anda ``http://localhost:phpmyadmin`` , sesuaikan nama db tersebut dengan nama db yang tertera pada ``.env``
-- Jalankan migration database pada terminal anda:
-```code
-php spark migrate --all
-```
-- Jika anda ingin menggunakan data rujukan diagnosis dari sistem ini, silahkan pakai seeder yang tersedia:
-```code
-php spark db:seed --all
-```
-- Jika sudah silahkan buka web serve dengan alamat url yang sudah anda tentukan sebelumnya.
-- Data login admin dapat dilihat di ``app/Database/Seeds/AdminSeeder``
+### Langkah Instalasi
 
-### Hal Yang Perlu Diperhatikan
-Jika anda ingin mengaktifkan *Login With Google* anda wajib melakukan konfigurasi terhadap email yang akan anda gunakan
-- pertama, anda harus mempunyai ``Client ID`` dan ``Client Secret`` yang didapat dari [Developers Console](https://console.developers.google.com), anda bisa mencari caranya di youtube/google dll.
-- kedua, pada bagian redirect URI [Developers Console](https://console.developers.google.com) anda wajib menyertakan ``login-google/callback`` pada bagian akhir url. contoh ``http:\\sispasi-umc.com\login-google\callback``
-- ketiga, jika anda sudah mempunyai keduanya, anda buka ``app/Config/Controllers/Auth.php`` dan ubah bagian ini:
-```code
-private function initializeGoogleClient()
-    {
-        $client = new Google_Client();
-        $client->setClientId('Masukkan Client ID Disini');
-        $client->setClientSecret('Masukkan Client Secret Disini');
-        $client->setRedirectUri(base_url('login-google/callback'));
-        $client->addScope('email');
-        $client->addScope('profile');
-        return $client;
-    }
-```
-- jika anda melakukan semua itu dengan benar, maka login with google akan bisa digunakan tanpa kendala.
+1. **Clone atau unduh** repository ini ke direktori web server Anda (misalnya `htdocs`):
+   ```bash
+   git clone https://github.com/mosyahi/Sistem-Pakar-Tingkat-Depresi.git
+   cd Sistem-Pakar-Tingkat-Depresi
+   ```
 
-Jika anda ingin mengaktifkan *Send Email OTP - Kritik dan Saran Email - Token Lupa Password* anda wajib melakukan konfigurasi terhadap email yang akan anda gunakan juga
-- pertama, anda harus mengkonfigurasi authenticated 2 langkah pada email yang ingin anda gunakan sebagai send OTP email dll
-- kedua, jika sudah maka anda akan diberikan password dalam bentuk acak yang nantinya kita gunakan.
-- ketiga, jika anda ingin mengkonfigurasi *Send OTP Email* maka anda buka ``app/Config/Controllers/RegisterController`` dan ubah bagian:
-```code
-        $mail = new PHPMailer();
-        $mail->isSMTP();
-        $mail->Host = 'smtp.gmail.com';
-        $mail->SMTPAuth = true;
-        $mail->Username = 'MASUKKAN EMAIL ANDA DISINI';
-        $mail->Password = 'MASUKKAN PASSWORD AUTHENTICATED 2 LANGKAH DISINI';
-        $mail->SMTPSecure = 'tls';
-        $mail->Port = 587;
+2. **Install dependencies** menggunakan Composer:
+   ```bash
+   composer install
+   ```
 
-        // Recipients
-        $mail->setFrom('MASUKKAN EMAIL ANDA DISINI', 'Sispasi UMC');
-        $mail->addAddress($email);
-```
-- Jika anda ingin mengkonfigurasi *Kritik dan Saran Email* maka anda buka ``app/Config/Controllers/KritikController``, dan *Send Token Reset Password* buka ``app/Config/Controllers/ResetPasswordController`` (ubah bagian seperti Send OTP Email).
+3. **Salin file environment** dari `.env.example` menjadi `.env`, lalu sesuaikan nama database, username, dan password:
+   ```bash
+   cp .env.example .env
+   ```
 
-## Kesimpulan
-Dengan adanya aplikasi sistem pakar diagnosis tingkat depresi ini diharapkan dapat membantu penanganan yang tepat terhadap teman-teman mahasiswa yang sedang mengalami depresi.
+4. **Atur Base URL** pada `app/Config/App.php` di bagian:
+   ```php
+   public string $baseURL = 'http://localhost:8080/';
+   ```
 
-Jangan lupa star yaa.....
+5. **Buat database baru** di phpMyAdmin / MySQL sesuai nama database pada `.env`, lalu jalankan migrasi & seeder:
+   ```bash
+   php spark migrate --all
+   php spark db:seed --all
+   ```
+   > Data login admin default dapat dilihat pada `app/Database/Seeds/AdminSeeder.php`.
 
-## License
-Copyright © 2023 Mosyahi.
+6. **Jalankan server lokal** CodeIgniter:
+   ```bash
+   php spark serve
+   ```
 
-## Author
-**Mosyahi**
+---
+
+## Konfigurasi Tambahan (Google OAuth & Email SMTP)
+
+<details>
+<summary><strong>1. Mengaktifkan Login with Google (OAuth2)</strong></summary>
+
+1. Buat `Client ID` dan `Client Secret` di [Google Cloud Console](https://console.cloud.google.com/).
+2. Tambahkan **Authorized Redirect URI** dengan akhiran `login-google/callback` (contoh: `http://localhost:8080/login-google/callback`).
+3. Buka `app/Controllers/Auth.php` (atau lokasi controller autentikasi terkait) dan isi kredensial Anda pada fungsi `initializeGoogleClient()`:
+   ```php
+   private function initializeGoogleClient()
+   {
+       $client = new Google_Client();
+       $client->setClientId('MASUKKAN_CLIENT_ID_ANDA');
+       $client->setClientSecret('MASUKKAN_CLIENT_SECRET_ANDA');
+       $client->setRedirectUri(base_url('login-google/callback'));
+       $client->addScope('email');
+       $client->addScope('profile');
+       return $client;
+   }
+   ```
+
+</details>
+
+<details>
+<summary><strong>2. Mengaktifkan Kirim Email (OTP, Kritik & Saran, Reset Password)</strong></summary>
+
+1. Aktifkan **2-Step Verification** pada akun Gmail pengirim, lalu buat **App Password**.
+2. Buka controller terkait (`RegisterController`, `KritikController`, dan `ResetPasswordController`) dan sesuaikan konfigurasi PHPMailer:
+   ```php
+   $mail = new PHPMailer();
+   $mail->isSMTP();
+   $mail->Host       = 'smtp.gmail.com';
+   $mail->SMTPAuth   = true;
+   $mail->Username   = 'EMAIL_ANDA@gmail.com';
+   $mail->Password   = 'APP_PASSWORD_GMAIL_ANDA';
+   $mail->SMTPSecure = 'tls';
+   $mail->Port       = 587;
+
+   $mail->setFrom('EMAIL_ANDA@gmail.com', 'Sispasi UMC');
+   $mail->addAddress($email);
+   ```
+
+</details>
+
+---
+
+## Kontribusi
+
+Kontribusi, laporan bug, dan saran pengembangan sangat diterima! Jika project ini bermanfaat untuk referensi atau tugas akhir kamu, jangan lupa beri **Star** pada repository ini.
+
+---
+
+## Lisensi
+
+Copyright © 2023 [Mosyahi](https://github.com/mosyahi). Dirilis di bawah lisensi [MIT](LICENSE).
